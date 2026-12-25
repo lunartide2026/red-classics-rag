@@ -1,0 +1,258 @@
+# 文献书架精选推荐与主题标签配置（独立于 catalog_snapshot.json，刷新快照不会丢失）
+# 主题标签：社会阶级 / 政治经济 / 哲学方法 / 组织治理
+# 如需增删推荐篇目，直接按 item_id 编辑本文件即可。
+
+themes:
+- 社会阶级
+- 政治经济
+- 哲学方法
+- 组织治理
+items:
+  core_10:mao_1925_class_analysis.md:
+    recommended: true
+    tags:
+    - 社会阶级
+  core_10:mao_1937_on_practice.md:
+    recommended: true
+    tags:
+    - 哲学方法
+  core_10:mao_1937_on_contradiction.md:
+    recommended: true
+    tags:
+    - 哲学方法
+  core_10:mao_1956_ten_relationships.md:
+    recommended: true
+    tags:
+    - 政治经济
+    - 组织治理
+  core_10:mao_1957_contradictions_among_people.md:
+    recommended: true
+    tags:
+    - 组织治理
+  core_10:marx_1848_communist_manifesto.md:
+    recommended: true
+    tags:
+    - 社会阶级
+  core_10:marx_1849_wage_labour_and_capital.md:
+    recommended: true
+    tags:
+    - 政治经济
+  core_10:marx_1867_capital_vol1_selected.md:
+    recommended: true
+    tags:
+    - 政治经济
+  core_10:lenin_1916_imperialism.md:
+    recommended: true
+    tags:
+    - 政治经济
+  core_10:lenin_1917_state_and_revolution.md:
+    recommended: true
+    tags:
+    - 组织治理
+  mao_anthology:src/000-中国社会各阶级的分析.md:
+    recommended: true
+    tags:
+    - 社会阶级
+  mao_anthology:src/001-湖南农民运动考察报告.md:
+    recommended: true
+    tags:
+    - 社会阶级
+  mao_anthology:src/002-中国的红色政权为什么能够存在？.md:
+    recommended: true
+    tags:
+    - 组织治理
+  mao_anthology:src/003-井冈山的斗争.md:
+    recommended: true
+    tags:
+    - 组织治理
+  mao_anthology:src/004-关于纠正党内的错误思想.md:
+    recommended: true
+    tags:
+    - 组织治理
+  mao_anthology:src/005-星星之火，可以燎原.md:
+    recommended: true
+    tags:
+    - 哲学方法
+  mao_anthology:src/006-反对本本主义.md:
+    recommended: true
+    tags:
+    - 哲学方法
+  mao_anthology:src/007-必须注意经济工作.md:
+    recommended: true
+    tags:
+    - 政治经济
+  mao_anthology:src/008-怎样分析农村阶级.md:
+    recommended: true
+    tags:
+    - 社会阶级
+  mao_anthology:src/010-关心群众生活，注意工作方法.md:
+    recommended: true
+    tags:
+    - 组织治理
+  mao_anthology:src/012-中国革命战争的战略问题.md:
+    recommended: true
+    tags:
+    - 哲学方法
+  mao_anthology:src/016-实践论.md:
+    recommended: true
+    tags:
+    - 哲学方法
+  mao_anthology:src/017-矛盾论.md:
+    recommended: true
+    tags:
+    - 哲学方法
+  mao_anthology:src/020-反对自由主义.md:
+    recommended: true
+    tags:
+    - 组织治理
+  mao_anthology:src/026-论持久战.md:
+    recommended: true
+    tags:
+    - 哲学方法
+  mao_anthology:src/031-青年运动的方向.md:
+    recommended: true
+    tags:
+    - 社会阶级
+  mao_anthology:src/043-新民主主义论.md:
+    recommended: true
+    tags:
+    - 政治经济
+    - 社会阶级
+  mao_anthology:src/059-改造我们的学习.md:
+    recommended: true
+    tags:
+    - 哲学方法
+  mao_anthology:src/063-整顿党的作风.md:
+    recommended: true
+    tags:
+    - 组织治理
+  mao_anthology:src/064-反对党八股.md:
+    recommended: true
+    tags:
+    - 组织治理
+  mao_anthology:src/065-在延安文艺座谈会上的讲话.md:
+    recommended: true
+    tags:
+    - 社会阶级
+  mao_anthology:src/070-关于领导方法的若干问题.md:
+    recommended: true
+    tags:
+    - 组织治理
+    - 哲学方法
+  mao_anthology:src/074-组织起来.md:
+    recommended: true
+    tags:
+    - 政治经济
+  mao_anthology:src/076-为人民服务.md:
+    recommended: true
+    tags:
+    - 组织治理
+  mao_anthology:src/082-论联合政府.md:
+    recommended: true
+    tags:
+    - 组织治理
+  mao_anthology:src/083-愚公移山.md:
+    recommended: true
+    tags:
+    - 哲学方法
+  mao_anthology:src/112-目前形势和我们的任务.md:
+    recommended: true
+    tags:
+    - 政治经济
+  mao_anthology:src/120-关于民族资产阶级和开明绅士问题.md:
+    recommended: true
+    tags:
+    - 社会阶级
+  mao_anthology:src/147-党委会的工作方法.md:
+    recommended: true
+    tags:
+    - 组织治理
+  mao_anthology:src/153-论人民民主专政--纪念中国共产党二十八周年.md:
+    recommended: true
+    tags:
+    - 组织治理
+  mao_anthology:src/179-工人阶级与资产阶级的矛盾是国内的主要矛盾.md:
+    recommended: true
+    tags:
+    - 社会阶级
+  mao_anthology:src/204-农业合作化的一场辩论和当前的阶级斗争.md:
+    recommended: true
+    tags:
+    - 社会阶级
+  mao_anthology:src/209-论十大关系.md:
+    recommended: true
+    tags:
+    - 政治经济
+    - 组织治理
+  mao_anthology:src/216-关于正确处理人民内部矛盾的问题.md:
+    recommended: true
+    tags:
+    - 组织治理
+  mao_anthology:src/217-在中国共产党全国宣传工作会议上的讲话.md:
+    recommended: true
+    tags:
+    - 组织治理
+  marxist_classics:马克思恩格斯全集03.md:
+    recommended: true
+    tags:
+    - 哲学方法
+  marxist_classics:马克思恩格斯全集04.md:
+    recommended: true
+    tags:
+    - 社会阶级
+  marxist_classics:马克思恩格斯全集19.md:
+    recommended: true
+    tags:
+    - 政治经济
+  marxist_classics:马克思恩格斯全集20.md:
+    recommended: true
+    tags:
+    - 哲学方法
+  marxist_classics:马克思恩格斯全集21.md:
+    recommended: true
+    tags:
+    - 社会阶级
+  marxist_classics:马克思恩格斯全集23.md:
+    recommended: true
+    tags:
+    - 政治经济
+  marxist_classics:马克思恩格斯全集24.md:
+    recommended: true
+    tags:
+    - 政治经济
+  marxist_classics:马克思恩格斯全集25上.md:
+    recommended: true
+    tags:
+    - 政治经济
+  marxist_classics:马克思恩格斯全集25下.md:
+    recommended: true
+    tags:
+    - 政治经济
+  marxist_classics:马克思恩格斯全集42.md:
+    recommended: true
+    tags:
+    - 社会阶级
+  marxist_classics:列宁全集第18卷.md:
+    recommended: true
+    tags:
+    - 哲学方法
+  marxist_classics:列宁全集第27卷.md:
+    recommended: true
+    tags:
+    - 政治经济
+  marxist_classics:列宁全集第33卷.md:
+    recommended: true
+    tags:
+    - 组织治理
+  marxist_classics:列宁全集第38卷.md:
+    recommended: true
+    tags:
+    - 哲学方法
+  marxist_classics:辩证法唯物论——(讲授提纲)(毛泽东).md:
+    recommended: true
+    tags:
+    - 哲学方法
+  marxist_classics:建国以来毛泽东文稿06.md:
+    recommended: true
+    tags:
+    - 组织治理

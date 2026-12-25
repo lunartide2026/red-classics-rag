@@ -1,0 +1,108 @@
+# Verified marxists.org/chinese/ starter corpus manifest (10 works, full eval coverage)
+# Run: uv run classic-rag fetch
+
+- filename: mao_1925_class_analysis.md
+  author: 毛泽东
+  book_name: 《毛泽东选集》第一卷
+  article_title: 《中国社会各阶级的分析》
+  written_year: 1925
+  category: 历史分析
+  source_tier: official
+  url: https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-19251201.htm
+
+- filename: mao_1937_on_practice.md
+  author: 毛泽东
+  book_name: 《毛泽东选集》第一卷
+  article_title: 《实践论》
+  written_year: 1937
+  category: 哲学
+  source_tier: official
+  url: https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-193707.htm
+
+- filename: mao_1937_on_contradiction.md
+  author: 毛泽东
+  book_name: 《毛泽东选集》第一卷
+  article_title: 《矛盾论》
+  written_year: 1937
+  category: 哲学
+  source_tier: official
+  url: https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-193708.htm
+
+- filename: mao_1956_ten_relationships.md
+  author: 毛泽东
+  book_name: 《毛泽东选集》第五卷（1977年版）
+  article_title: 《论十大关系》
+  written_year: 1956
+  category: 政治经济学
+  source_tier: official
+  url: https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-19560425.htm
+
+- filename: mao_1957_contradictions_among_people.md
+  author: 毛泽东
+  book_name: 《毛泽东选集》第五卷（1977年版）
+  article_title: 《关于正确处理人民内部矛盾的问题》
+  written_year: 1957
+  category: 哲学
+  source_tier: official
+  url: https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-19570227.htm
+
+- filename: marx_1848_communist_manifesto.md
+  author: 马克思
+  book_name: 《马克思恩格斯选集》第一卷
+  article_title: 《共产党宣言》
+  written_year: 1848
+  category: 政治经济学
+  source_tier: official
+  url: https://www.marxists.org/chinese/marx/01.htm
+
+- filename: marx_1849_wage_labour_and_capital.md
+  author: 马克思
+  book_name: 《马克思恩格斯选集》第一卷
+  article_title: 《雇佣劳动与资本》
+  written_year: 1849
+  category: 政治经济学
+  source_tier: official
+  url: https://www.marxists.org/chinese/marx/mia-chinese-marx-1847-1849.htm
+
+- filename: marx_1867_capital_vol1_selected.md
+  author: 马克思
+  book_name: 《资本论》第一卷
+  article_title: 《资本论》第一卷（核心选章）
+  written_year: 1867
+  category: 政治经济学
+  source_tier: official
+  source_url: https://www.marxists.org/chinese/marx/capital/index.htm
+  urls:
+    - https://www.marxists.org/chinese/marx/capital/04.htm
+    - https://www.marxists.org/chinese/marx/capital/07.htm
+    - https://www.marxists.org/chinese/marx/capital/10.htm
+    - https://www.marxists.org/chinese/marx-engels/23/024.htm
+    - https://www.marxists.org/chinese/marx/capital/14.htm
+    - https://www.marxists.org/chinese/marx/capital/17.htm
+    - https://www.marxists.org/chinese/marx/capital/19.htm
+    - https://www.marxists.org/chinese/marx/capital/23.htm
+
+- filename: lenin_1916_imperialism.md
+  author: 列宁
+  book_name: 《列宁选集》第二卷
+  article_title: 《帝国主义是资本主义的最高阶段》
+  written_year: 1916
+  category: 政治经济学
+  source_tier: official
+  url: https://www.marxists.org/chinese/lenin/15.htm
+
+- filename: lenin_1917_state_and_revolution.md
+  author: 列宁
+  book_name: 《列宁选集》第三卷
+  article_title: 《国家与革命》
+  written_year: 1917
+  category: 历史分析
+  source_tier: official
+  source_url: https://www.marxists.org/chinese/lenin/191708-09/index.htm
+  urls:
+    - https://www.marxists.org/chinese/lenin/191708-09/01.htm
+    - https://www.marxists.org/chinese/lenin/191708-09/02.htm
+    - https://www.marxists.org/chinese/lenin/191708-09/03.htm
+    - https://www.marxists.org/chinese/lenin/191708-09/04.htm
+    - https://www.marxists.org/chinese/lenin/191708-09/05.htm
+    - https://www.marxists.org/chinese/lenin/191708-09/06.htm

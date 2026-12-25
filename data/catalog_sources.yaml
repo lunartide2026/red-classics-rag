@@ -1,0 +1,30 @@
+# Online corpus catalog registry (pinned to verified Commit SHAs to prevent upstream drift)
+# To track upstream updates, update `ref` to a newer commit SHA or branch name and run catalog refresh.
+
+sources:
+  core_10:
+    label: "核心推荐（10 篇）"
+    description: "涵盖毛选、马克思、列宁经典代表作，已验证高纯度清洗，适合冷启动快速体验与回归评测"
+    type: "marxists_manifest"
+    manifest_path: "data/corpus_manifest.yaml"
+
+  mao_anthology:
+    label: "《毛泽东选集》1–5 卷（按篇）"
+    description: "按单篇拆分的《毛泽东选集》第一至五卷，结构规整，支持搜索与秒级单篇入库"
+    type: "github_mao_anthology"
+    repo: "weiyinfu/MaoZeDongAnthology"
+    ref: "cf86018096980815a5b885dd9d7211da29fbf287"
+    branch_hint: "master"
+    path_prefix: "src/"
+    readme_path: "README.md"
+    author: "毛泽东"
+    source_tier: "official"
+
+  marxist_classics:
+    label: "马恩列斯毛全集（按卷）"
+    description: "一站式全集纯 Markdown 库，含《马恩全集》1–50卷、《列宁全集》1–53卷、《建国以来毛泽东文稿》1–13册、《斯大林全集》等"
+    type: "github_prismscopes"
+    repo: "PrismScopes/marxist-classics-markdown"
+    ref: "c2cea1888fe0d3b7f9856e2a50b112718541f782"
+    branch_hint: "main"
+    path_prefix: ""

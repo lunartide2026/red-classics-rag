@@ -1,0 +1,49 @@
+services:
+  postgres:
+    image: pgvector/pgvector:pg16
+    container_name: classic-rag-pg
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-classic_rag}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-classic_rag_dev_pwd}
+      POSTGRES_DB: ${POSTGRES_DB:-classic_rag}
+    ports:
+      - "${POSTGRES_BIND_IP:-127.0.0.1}:${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - classic_rag_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-classic_rag} -d ${POSTGRES_DB:-classic_rag}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: classic-rag-app
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      DATABASE_URL: ${DOCKER_DATABASE_URL:-}
+      POSTGRES_HOST: ${POSTGRES_HOST:-postgres}
+      POSTGRES_PORT_INTERNAL: "5432"
+      POSTGRES_USER: ${POSTGRES_USER:-classic_rag}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-classic_rag_dev_pwd}
+      POSTGRES_DB: ${POSTGRES_DB:-classic_rag}
+    ports:
+      - "${APP_PORT:-8000}:8000"
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    volumes:
+      - ./data:/app/data
+    profiles:
+      - full
+
+volumes:
+  classic_rag_pgdata:
