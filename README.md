@@ -182,11 +182,17 @@ uv run python eval/run_eval.py
 
 ---
 
-## 数据来源与版权声明
+## 致谢与版权声明
 
-- 本仓库**仅包含检索引擎代码、篇目目录索引与推荐标签，不存储、不打包也不再分发任何原著全文**（所有文献均由用户在本地按需从公开来源自行拉取或本地上传）。
-- 在线书架数据来源致谢：[中文马克思主义文库 (`marxists.org`)](https://www.marxists.org/chinese/)、[weiyinfu/MaoZeDongAnthology](https://github.com/weiyinfu/MaoZeDongAnthology)、[PrismScopes/marxist-classics-markdown](https://github.com/PrismScopes/marxist-classics-markdown)。
-- 所拉取文献的版权（含译文与编校权益）均归原著作权人、译者及原出版方所有，**本项目与相关文本仅供个人学习与学术研究使用，请勿用于任何商业用途**。
+本项目的检索与溯源能力离不开前辈与开源社区多年来的无偿整理、OCR 校对与结构化沉淀。在此向以下公开文献库的维护者与所有参与数字化录入、校勘的志愿者致以诚挚感谢：
+
+- **[中文马克思主义文库 (`marxists.org`)](https://www.marxists.org/chinese/)**：二十余年来坚持以公益方式收集、整理并免费向全球中文读者开放马克思主义经典原著，让珍贵的思想史料触手可及。本项目「核心推荐 10 篇」即直接溯源至文库页面。
+- **[weiyinfu/MaoZeDongAnthology](https://github.com/weiyinfu/MaoZeDongAnthology)**：将《毛泽东选集》第一至五卷按单篇细致拆分并整理为规整的 Markdown 文本，极大降低了逐篇检索、精读与学习的门槛。
+- **[PrismScopes/marxist-classics-markdown](https://github.com/PrismScopes/marxist-classics-markdown)**：耗时费力将庞大的《马恩全集》《列宁全集》《斯大林全集》《建国以来毛泽东文稿》等典籍系统化地转为纯 Markdown 格式，为系统性研究提供了极为宝贵的文本基础。
+
+**版权与使用说明**：
+- 本仓库**仅包含检索引擎代码、篇目目录索引与推荐标签，不存储、不打包也不再分发任何原著全文**（所有文献均由用户在本地按需从上述公开来源自行拉取或自行上传）。
+- 所拉取文献的版权（含译文与编校权益）均归原著作权人、译者及原出版方所有；**本项目与相关文本仅供个人学习与学术研究使用，请勿用于任何商业用途**。
 
 ## 开源协议
 
