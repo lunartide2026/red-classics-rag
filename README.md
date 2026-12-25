@@ -48,8 +48,7 @@
 
 #### 第 1 步：下载本项目（不需要装 Git）
 1. 在本页面右上角点绿色按钮 **`<> Code`** → 点 **`Download ZIP`** 下载压缩包；
-2. 解压到一个**纯英文路径**的文件夹（例如 `D:
-ed-classics-rag`，尽量避免中文路径和桌面）。
+2. 解压到一个**纯英文路径**的文件夹（例如 `D:\red-classics-rag`，尽量避免中文路径和桌面）。
 
 #### 第 2 步：安装并启动 Docker Desktop（只需要装这一次）
 1. 打开 [Docker Desktop 官网](https://www.docker.com/products/docker-desktop/)，下载对应你系统的安装包（Windows 选 *Download for Windows - AMD64*，苹果 M 芯片 Mac 选 *Apple Silicon*）；
