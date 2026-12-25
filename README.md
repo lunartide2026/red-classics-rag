@@ -27,7 +27,7 @@
 2. 打开「文献书架」一键导入核心 10 篇（或点 **`★ 仅看推荐`** 按需勾选经典著作）即可开始提问。
 
 <details>
-<summary><b>🤖 懒得手动装环境？如果你有 AI Agent（Antigravity / Claude Code / Codex / Cursor 等），点这里复制一句话让它帮你全自动装好</b></summary>
+<summary><b>🤖 懒得手动装环境？如果你有 AI Agent（DeepSeek Harness / Antigravity / Claude Code / Codex / Cursor 等），点这里复制一句话让它帮你全自动装好</b></summary>
 
 直接把下面这段话复制发给你的 AI Agent（无需懂任何命令行）：
 
@@ -47,11 +47,12 @@
 
 #### 第 1 步：下载本项目（不需要装 Git）
 1. 在本页面右上角点绿色按钮 **`<> Code`** → 点 **`Download ZIP`** 下载压缩包；
-2. 解压到一个**纯英文路径**的文件夹（例如 `D:ed-classics-rag`，尽量避免中文路径和桌面）。
+2. 解压到一个**纯英文路径**的文件夹（例如 `D:
+ed-classics-rag`，尽量避免中文路径和桌面）。
 
 #### 第 2 步：安装并启动 Docker Desktop（只需要装这一次）
 1. 打开 [Docker Desktop 官网](https://www.docker.com/products/docker-desktop/)，下载对应你系统的安装包（Windows 选 *Download for Windows - AMD64*，苹果 M 芯片 Mac 选 *Apple Silicon*）；
-2. 双击安装包，**保持默认勾选一路点 Next / OK** 即可（Windows 安装完成后按提示重启一次电脑，所需组件会自动装好，**不需要你手动安装 Linux**）；
+2. 双击安装包，**保持默认勾选 `Use WSL 2 instead of Hyper-V (recommended)` 一路点 Next / OK** 即可（Windows 安装完成后按提示重启一次电脑，所需组件会自动装好，**不需要你手动安装 Linux**）；
 3. 电脑重启后打开 **Docker Desktop**，看到界面左下角图标变成**绿色（Engine running）**即表示就绪。
    > *若打开 Docker Desktop 时弹窗提示缺少或需更新 WSL 组件，按弹窗提示点击确认，或在 Windows 开始菜单搜索 `PowerShell`（右键“以管理员身份运行”）执行 `wsl --update` 后重启电脑即可。*
 
