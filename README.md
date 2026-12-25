@@ -31,7 +31,7 @@
 2. 打开「文献书架」一键导入核心 10 篇（或点 **`★ 仅看推荐`** 按需勾选经典著作）即可开始提问。
 
 <details>
-<summary><b>🤖 懒得手动装环境？如果你有 AI Agent（DeepSeek Harness / Antigravity / Claude Code / Codex / Cursor 等），点这里复制一句话让它帮你全自动装好</b></summary>
+<summary><b>⭐ 最推荐 · 🤖 让 AI Agent 全自动帮你部署（DeepSeek Harness / Antigravity / Claude Code / Codex / Cursor 等，点这里复制一句话）</b></summary>
 
 直接把下面这段话复制发给你的 AI Agent（无需懂任何命令行）：
 
