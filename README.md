@@ -4,6 +4,10 @@
 
 支持空库冷启动、按需从锁定 Commit 的开源全集拉取经典文献或上传本地文本、精选推荐标签筛选、多轮上下文追问与压缩，以及原著引文核验。支持 **Windows / Linux / macOS** 跨平台运行。
 
+| 三栏溯源工作台（空库两步引导） | 文献书架（按需拉取 + `★ 仅看推荐` 与主题标签） |
+| :---: | :---: |
+| ![工作台预览](docs/screenshots/workbench.png) | ![文献书架预览](docs/screenshots/bookshelf.png) |
+
 ---
 
 ## 一键启动（推荐 · Docker，无需配置 `.env`）
