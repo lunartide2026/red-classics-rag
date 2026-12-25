@@ -4,9 +4,6 @@
 
 支持空库冷启动、按需从锁定 Commit 的开源全集拉取经典文献或上传本地文本、精选推荐标签筛选、多轮上下文追问与压缩，以及原著引文核验。支持 **Windows / Linux / macOS** 跨平台运行。
 
-| 三栏溯源工作台（空库两步引导） | 文献书架（按需拉取 + `★ 仅看推荐` 与主题标签） |
-| :---: | :---: |
-| ![工作台预览](docs/screenshots/workbench.png) | ![文献书架预览](docs/screenshots/bookshelf.png) |
 
 ---
 
@@ -70,6 +67,18 @@ ed-classics-rag`，尽量避免中文路径和桌面）。
 - **以后想更新代码**：重新下载最新 ZIP 覆盖（或 `git pull`），再双击 `start.bat` 即可。
 
 </details>
+
+---
+
+## 界面预览
+
+**三栏溯源工作台（空库冷启动两步引导）**
+
+![三栏溯源工作台](docs/screenshots/workbench.png)
+
+**文献书架（锁定 Commit 按需拉取 + `★ 仅看推荐` 与主题标签）**
+
+![文献书架预览](docs/screenshots/bookshelf.png)
 
 ---
 
