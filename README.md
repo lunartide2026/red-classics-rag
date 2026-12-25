@@ -182,6 +182,12 @@ uv run python eval/run_eval.py
 
 ---
 
+## 数据来源与版权声明
+
+- 本仓库**仅包含检索引擎代码、篇目目录索引与推荐标签，不存储、不打包也不再分发任何原著全文**（所有文献均由用户在本地按需从公开来源自行拉取或本地上传）。
+- 在线书架数据来源致谢：[中文马克思主义文库 (`marxists.org`)](https://www.marxists.org/chinese/)、[weiyinfu/MaoZeDongAnthology](https://github.com/weiyinfu/MaoZeDongAnthology)、[PrismScopes/marxist-classics-markdown](https://github.com/PrismScopes/marxist-classics-markdown)。
+- 所拉取文献的版权（含译文与编校权益）均归原著作权人、译者及原出版方所有，**本项目与相关文本仅供个人学习与学术研究使用，请勿用于任何商业用途**。
+
 ## 开源协议
 
 本项目采用 **[GNU General Public License v3.0 (GPL-3.0)](LICENSE)** 协议开源。
